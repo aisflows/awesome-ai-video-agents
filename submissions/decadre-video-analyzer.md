@@ -1,7 +1,7 @@
 ---
 slug: decadre-video-analyzer
 name: Analyze reference videos into Image/Video/Audio AI prompts, LUTs & MCP
-summary: Sends a reference video (<=210s) to DeCadre Remote MCP and returns Image/Video/Audio AI prompts, BXX_AI_BLOCK.zip, Ref Swap (Pro), LUT, LUFS/BPM & optional exports.
+summary: Sends a reference video (<=210s) to DeCadre Remote MCP and returns Image/Video/Audio AI prompts, BXX_AI_BLOCK.zip, Ref Swap (Pro), LUT, LUFS/BPM & CapCut/Resolve/Premiere/Blender timelines.
 description: >
   Connects coding and creative agents to the hosted DeCadre Remote HTTP MCP server
   (https://aisflows.com/api/decadre/mcp) with zero local Python or FFmpeg setup —
@@ -10,7 +10,7 @@ description: >
   read_analysis_artifact. Outputs model-ready AI prompts across 11 languages (Nano Banana / Seedream,
   Midjourney, Seedance, Kling, Wan, Suno, Seed Audio 1.5, ElevenLabs), Ref Swap (Pro),
   BXX_AI_BLOCK.zip, timed storyboard frames, Rec.709 33x33x33 .cube 3D LUT, canonical 5-color
-  palette, LUFS/BPM beat grid, clean SRT, and optional exports (CapCut, HyperFrames, Remotion TSX,
+  palette, LUFS/BPM beat grid, clean SRT, and ready timelines (CapCut, HyperFrames, Remotion TSX,
   FFmpeg, DaVinci Resolve, Premiere XML, Final Cut Pro, Blender 3D previs). Not for rendering or
   generating new footage from scratch (pair with a generation or rendering workflow afterward).
 type: skill
