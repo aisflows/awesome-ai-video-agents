@@ -33,7 +33,7 @@ notFor:
   - Generating new AI video clips from a blank text prompt (use a text-to-video skill)
   - Offline local-only forensic classification without a remote service (use rea-video)
 example:
-  url: https://github.com/aisflows/decadre-showcase/blob/main/assets/01-decadre-storyboard-1920x1080.png
+  url: https://github.com/aisflows/decadre-showcase/blob/main/assets/01-decadre-overview-live-1920x1080.png
   credit: AIS FLOWS
   note: Timed storyboard frames, Rec.709 33x33x33 .cube 3D LUT, and 8 ready export packs generated from a 48s commercial reference.
 ---
